@@ -24,3 +24,11 @@ Splash -> Login -> (Register | Forgot -> Reset -> Login) -> Dashboard -> Profile
 2. Open in Android Studio.
 3. Sync Gradle.
 4. Run on Emulator or Physical Device (Min SDK 24).
+5. 
+## Assignment 3 Features Added
+- **Adapters**: Custom RecyclerView Adapter (`MyAdapter.java`) to display data.
+- **Data Source Integration**: Internal List/Array used for displaying tasks.
+- **Options Menu**: Added Options Menu in Dashboard for Logout and About.
+- **Context/Popup Menu**: Added Popup Menu on list item long-press (Edit/Delete).
+- **Tab Navigation**: Implemented Tabs (Tasks/Notes) on the Dashboard.
+- **Navigation Drawer**: Implemented Side Navigation Drawer (Home, Profile, Settings).
